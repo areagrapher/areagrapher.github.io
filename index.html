@@ -116,7 +116,37 @@ footer{border-top:1px solid var(--line);margin-top:38px;padding:20px 0;color:var
 @media(max-width:520px){main{padding:24px 18px 18px}header{padding-bottom:20px}.brand-en{font-size:26px}.brand-ko{font-size:9px}.hero{padding:53px 0 36px}h1{font-size:clamp(38px,10.5vw,55px)}.grid{grid-template-columns:1fr;gap:12px}.tile{min-height:185px;padding:18px;gap:10px}.tile h2{font-size:23px}.share{padding:9px 12px}.hero p{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.tile.active:hover{transform:none}.tile:hover:before{background-position:50% 0}}
 
-.about-brand{margin-top:48px;padding-top:26px;border-top:1px solid var(--line)}.about-brand h2{font-size:clamp(24px,3vw,34px);letter-spacing:-.04em;margin:16px 0 12px}.about-brand h2 span{font-size:.48em;font-weight:500;letter-spacing:.12em;color:var(--muted);margin-left:8px}.about-brand p{color:var(--muted);font-size:14px;line-height:1.8;margin:8px 0;max-width:850px}.about-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:23px 0}.about-details h3{font-size:15px;margin:0 0 7px}.about-details h3 span{font-size:11px;font-weight:500;color:var(--muted);margin-left:5px}.about-details a{color:var(--accent);text-underline-offset:3px}.official-links{display:flex;gap:10px;flex-wrap:wrap}.official-links a{font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:100px;padding:8px 13px;text-decoration:none}.official-links a:hover{border-color:var(--accent)}@media(max-width:520px){.about-details{grid-template-columns:1fr;gap:16px}.about-brand{margin-top:35px}}
+/* Editorial artist profile */
+.about-brand{margin-top:64px;padding-top:27px;border-top:1px solid var(--line)}
+.about-kicker{margin-bottom:24px}
+.about-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,65px);align-items:center;padding:30px 32px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(ellipse at 8% 0%,#30263e 0,transparent 68%),#191820}
+.about-identity{min-width:0}
+.about-monogram{width:49px;height:49px;display:grid;grid-auto-flow:column;place-content:center;gap:0;background:#15131c;border:1px solid #554766;border-radius:13px;font-size:34px;letter-spacing:-.1em;font-weight:750;line-height:1;color:#f4efff;padding-right:4px;margin-bottom:19px}
+.about-monogram span,.about-identity h2 span{color:var(--accent)}
+.about-identity h2{margin:0;font-size:clamp(30px,4.3vw,48px);font-weight:730;line-height:1.1;letter-spacing:-.065em;overflow-wrap:anywhere}
+.about-ko{font-size:11px;color:#c0b7d0;letter-spacing:.3em;margin-top:8px}
+.about-role{font-size:13px;color:var(--muted);margin:18px 0 15px;line-height:1.5}
+.about-pillars{display:flex;flex-wrap:wrap;gap:7px}.about-pillars span{padding:5px 10px;border-radius:20px;border:1px solid #53465e;color:#d8cce9;font-size:11px;letter-spacing:.03em}
+.about-story{border-left:1px solid #ffffff18;padding-left:clamp(20px,4vw,42px);min-width:0}.about-story h3{font-size:clamp(26px,3.3vw,40px);font-weight:650;letter-spacing:-.055em;line-height:1.15;margin:0 0 19px;color:#f1eafc}
+.about-story p{font-size:14px;color:var(--muted);line-height:1.8;margin:0 0 14px;word-break:keep-all;overflow-wrap:break-word}.about-story p:last-child{margin:0;color:#bfb8ca}
+.about-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.about-panel{border:1px solid var(--line);border-radius:18px;background:#191820;padding:25px;min-width:0;display:flex;flex-direction:column}
+.about-panel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:15px}.about-panel-heading svg{width:24px;height:24px;color:var(--accent);flex-shrink:0}
+.about-overline{font-size:10px;font-weight:650;letter-spacing:.15em;color:var(--accent);line-height:1.5}
+.about-panel h3{font-size:22px;font-weight:650;letter-spacing:-.035em;line-height:1.2;margin:9px 0 5px}
+.about-subtitle{font-size:12px;color:var(--muted);letter-spacing:.05em}
+.about-list{list-style:none;margin:0;padding:0;flex:1;display:grid;grid-auto-rows:1fr}
+.about-list li{border-top:1px solid #ffffff13;padding:15px 0;display:flex;flex-direction:column;gap:5px;justify-content:center;min-width:0}
+.about-list strong{font-size:15px;font-weight:650;line-height:1.45;color:#f1edf8;overflow-wrap:anywhere}
+.about-list span{font-size:12px;line-height:1.6;color:var(--muted);overflow-wrap:break-word;word-break:keep-all}
+.recognition-list strong{color:var(--accent)}
+.about-more{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #ffffff13;padding-top:14px;color:var(--accent);font-size:12px;text-decoration:none;line-height:1.5}
+.about-more:hover{text-decoration:underline;text-underline-offset:4px}
+.about-connect{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding:21px 0 3px}
+.about-connect p{color:var(--muted);font-size:12px;margin:5px 0 0}
+.official-links{display:flex;gap:8px;flex-wrap:wrap}.official-links a{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#ded5eb;border:1px solid #4a4256;border-radius:100px;padding:9px 13px;text-decoration:none;transition:box-shadow .2s,border-color .2s,background .2s}.official-links a span{color:var(--accent)}.official-links a:hover{border-color:var(--accent);background:#282137;box-shadow:0 0 15px #b398ff25}
+@media(max-width:820px){.about-intro{padding:25px;gap:22px}.about-story{padding-left:22px}}
+@media(max-width:650px){.about-brand{margin-top:44px}.about-intro,.about-details{grid-template-columns:1fr}.about-intro{padding:23px}.about-story{border-left:0;border-top:1px solid #ffffff18;padding:24px 0 0}.about-panel{padding:21px}.about-connect{gap:14px}.about-story p{font-size:14px}}
 </style>
 </head>
 <body>
@@ -156,15 +186,45 @@ footer{border-top:1px solid var(--line);margin-top:38px;padding:20px 0;color:var
 </article>
 </div></section>
 <section class="about-brand" aria-labelledby="about-heading">
-  <div class="section-heading">ABOUT THE ARTIST</div>
-  <h2 id="about-heading">areagrapher <span lang="ko">에어리어그래퍼</span></h2>
-  <p>areagrapher is an independent artist and AI creator working across music, music videos and visual art. The name brings together AI, Reality, Emotion and Art with the suffix “-grapher”. The project explores how creative technology can connect memory, emotion and storytelling.</p>
-  <p lang="ko">에어리어그래퍼(areagrapher)는 AI 기술을 활용해 음악, 뮤직비디오, 이미지와 영상 예술을 창작하는 독립 아티스트 프로젝트입니다. 음악과 시각적 스토리텔링을 통해 기억과 감정을 연결하고, 새로운 창작 기술을 탐구합니다.</p>
-  <div class="about-details">
-    <div><h3>Selected releases <span lang="ko">대표 발매작</span></h3><p><span lang="ko">봄은 오는가</span> (IS SPRING COMING), DON'T STAY, <span lang="ko">백색소음 속에 널 불러</span> (MAYDAY, MAYDAY).</p><p>Explore the discography on the official music profiles.</p></div>
-    <div><h3>Selected recognition <span lang="ko">주요 활동</span></h3><p lang="ko">공식 프로필 기준: 한국음악저작권협회 회원, 스마트건설 엑스포 생성형 AI 공모전 음악 부문 대상, DON'T STAY 뮤직비디오 Chroma Awards Top 11 Finalist (Pop &amp; Asia Pop).</p><p>See the <a href="https://litt.ly/areagrapher">artist's published profile</a> for details.</p></div>
+  <div class="section-heading about-kicker">ABOUT THE ARTIST</div>
+  <div class="about-intro">
+    <div class="about-identity">
+      <div class="about-monogram" aria-hidden="true">a<span>.</span></div>
+      <h2 id="about-heading">areagrapher<span>.</span></h2>
+      <div class="about-ko" lang="ko">에어리어그래퍼</div>
+      <p class="about-role">Independent Artist &amp; AI Creator</p>
+      <div class="about-pillars" aria-label="AI, Reality, Emotion, Art"><span>AI</span><span>Reality</span><span>Emotion</span><span>Art</span></div>
+    </div>
+    <div class="about-story">
+      <h3>Where technology<br>meets emotion.</h3>
+      <p>areagrapher is an independent artist and AI creator working across music, music videos and visual art. The name brings together AI, Reality, Emotion and Art with “-grapher” — a creative identity that explores the connections between technology, memory and emotion.</p>
+      <p lang="ko">에어리어그래퍼는 AI 기술과 예술적 감성을 연결하는 독립 아티스트입니다. 음악과 뮤직비디오, 비주얼 아트를 통해 기억과 감정을 표현하며 새로운 창작의 가능성을 탐구합니다.</p>
+    </div>
   </div>
-  <nav class="official-links" aria-label="Official artist channels"><a href="https://profile.areagrapher.com/">Artist profile ↗</a><a href="https://open.spotify.com/artist/2jRnoRm2BNyPkOlzymJ2Fq">Spotify ↗</a><a href="https://www.melon.com/artist/timeline.htm?artistId=3751848">Melon ↗</a><a href="https://www.youtube.com/@areagrapher">YouTube ↗</a><a href="https://www.instagram.com/areagrapher/">Instagram ↗</a></nav>
+  <div class="about-details">
+    <section class="about-panel" aria-labelledby="releases-heading">
+      <div class="about-panel-heading"><div><span class="about-overline">01 / MUSIC</span><h3 id="releases-heading">Selected releases</h3><span class="about-subtitle" lang="ko">대표 발매작</span></div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="16" rx="3" ry="2.5"/></svg></div>
+      <ul class="about-list release-list">
+        <li><strong lang="ko">봄은 오는가</strong><span>IS SPRING COMING</span></li>
+        <li><strong>DON'T STAY</strong><span>Music &amp; Visual Storytelling</span></li>
+        <li><strong lang="ko">백색소음 속에 널 불러</strong><span>MAYDAY, MAYDAY</span></li>
+      </ul>
+      <a class="about-more" href="https://profile.areagrapher.com/">Explore artist profile <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="about-panel" aria-labelledby="recognition-heading">
+      <div class="about-panel-heading"><div><span class="about-overline">02 / RECOGNITION</span><h3 id="recognition-heading">Selected recognition</h3><span class="about-subtitle" lang="ko">주요 활동 및 수상</span></div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-2 9 5.5-3 5.5 3-2-9"/></svg></div>
+      <ul class="about-list recognition-list">
+        <li><strong>Grand Prize</strong><span lang="ko">스마트건설 엑스포 생성형 AI 공모전 · 음악 부문 대상</span></li>
+        <li><strong>Top 11 Finalist</strong><span>Chroma Awards · DON'T STAY · Pop &amp; Asia Pop</span></li>
+        <li><strong>KOMCA Member</strong><span lang="ko">한국음악저작권협회 회원</span></li>
+      </ul>
+      <a class="about-more" href="https://litt.ly/areagrapher"><span>Artist profile · <span lang="ko">공개 이력 출처</span></span><span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+  <div class="about-connect">
+    <div><span class="about-overline">STAY CONNECTED</span><p lang="ko">공식 음악 및 소셜 채널</p></div>
+    <nav class="official-links" aria-label="Official artist channels"><a href="https://profile.areagrapher.com/">Profile <span aria-hidden="true">↗</span></a><a href="https://open.spotify.com/artist/2jRnoRm2BNyPkOlzymJ2Fq">Spotify <span aria-hidden="true">↗</span></a><a href="https://www.melon.com/artist/timeline.htm?artistId=3751848">Melon <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@areagrapher">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/areagrapher/">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.threads.net/@areagrapher">Threads <span aria-hidden="true">↗</span></a></nav>
+  </div>
 </section>
 <footer><span>© 2026 areagrapher. All rights reserved.</span><span>AI · Reality · Emotion · Art</span></footer>
 </main>
